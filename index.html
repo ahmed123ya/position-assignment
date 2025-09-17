@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        #top{
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            background-color: black;
+            width: 100%;
+            height: 7vh;
+            color: white;
+            z-index: 1000;
+            position: relative;
+        }   
+        #top > p{
+            font-size: 14px;
+            font-weight: 900;
+        }
+        #top a{
+            text-decoration: none;
+            color:  #1DA493
+        }
+        #icons{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        #icons i{
+            margin: 0 10px;
+            cursor: pointer;
+        }
+        #p2{
+            margin-left: -400px;
+        }
+        #p1{
+            margin-right: 0px;
+            margin-left: -100px;
+        }
+        header{
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            height: 10vh; 
+  position: sticky;
+  top: 0;
+  width: 100%;
+  background: white;
+  z-index: 999;
+        }
+        header h1{
+            font-size: 30px;
+            font-weight: 900;
+            color: black;
+            cursor: pointer;
+        }
+        header h1 p{
+            display: inline;
+            color:  #1DA493 ;
+        }
+        #links{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 30%;
+        }
+        #links a{
+            text-decoration: none;
+            color: black;
+            font-size: 14px;
+            cursor: pointer;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+        }
+        #links a:hover{
+            color:  #1DA493 ;
+
+        }
+       #links > #home{
+            color:  #136e62 ;
+        }
+         #body{
+                
+                width: 100%;
+            }
+        #body img{
+            width: 100%;
+            height: 100vh;
+        }
+        #content{
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%,-50%);
+            text-align: center;
+            color: white;
+
+        }
+        #content h2{
+            font-size: 50px;
+            font-weight: 900;
+            margin-bottom: 20px;
+        }
+        #content h2::selection{
+            background-color: black;
+        }
+        
+        #content p{
+            font-size: 20px;
+            margin-bottom: 50px;
+        }
+        #content p::selection{
+            background-color: black;
+        }
+        #content button{
+            padding: 10px 20px;
+            font-size: 16px;
+            font-weight: 900;
+            color: black;
+            background-color:  #1DA493 ;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+        }
+        #content button:hover{
+            background-color:  #136e62 ;
+            color: white;
+        }
+        .heading{
+            display: flex;
+            justify-content: space-around;
+            }
+            #heading1{
+            width: 30%;
+
+            }
+#heading2{
+            width: 30%;
+            
+            }
+        #heading3{
+            width: 30%;
+            
+            }
+        .heading h2{
+            color: #1DA493;
+            font-size: 30px;
+            font-weight: 900;
+            margin: 20px 0;
+        }
+        .heading h2::selection{
+            background-color: black;
+        }
+        .heading ul{
+            list-style: none;
+            margin-bottom: 20px;
+        }
+        .heading li{
+            font-size: 14px;
+            margin-bottom: 20px;
+            color: gray;
+        }
+        .list li{
+            font-weight: 900;
+            list-style: disc;
+
+        }
+        .heading li::selection{
+            background-color: black;
+        }
+        .pictures{
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin: 20px 0;
+            text-align: center;
+            
+        }
+        
+        .pictures div{
+            width: 30%;
+            margin-bottom: 20px;
+            cursor: pointer;
+            position: relative;
+            text-align: center;
+           
+        }
+        .pictures div:h2{
+            font-size: 20px;
+            font-weight: 900;
+            margin: 10px 0;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+        .pictures img{
+            width: 100%;
+            height: 300px;
+        }
+        body > h2{
+            font-size: 20px;
+            font-weight: 900;
+            margin: 10px 0;
+            text-align: center;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            text-decoration: underline;
+        }
+        .pictures > p{
+            color: gray;
+            font-size: 14px;
+            margin-bottom: 5px;
+        }
+
+        #work1 , #work2, #work3, #work4, #work5, #work6{
+            position: absolute;
+            top: 60%;
+            left: 50%;
+            transform: translate(-50%,-50%);
+            bottom: 10%;
+            text-align: center;
+            color: white;
+            display: none;
+        }
+        #box1:hover #work1, #box2:hover #work2, #box3:hover #work3, #box4:hover #work4, #box5:hover #work5, #box6:hover #work6{
+            display: block;
+           
+
+        }
+        #work1 h2, #work2 h2, #work3 h2, #work4 h2, #work5 h2, #work6 h2{
+            font-size: 14px;
+            font-weight: 900;
+            margin-bottom:5px;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+        #work1 p, #work2 p, #work3 p, #work4 p, #work5 p, #work6 p{
+            font-size: 12px;
+            color: gray;
+        }
+        #work1 h2::selection, #work2 h2::selection, #work3 h2::selection, #work4 h2::selection, #work5 h2::selection, #work6 h2::selection{
+            background-color: black;
+        }
+        #work1 p::selection, #work2 p::selection, #work3 p::selection, #work4 p::selection, #work5 p::selection, #work6 p::selection{
+            background-color: black;
+        }
+        #work1:hover, #work2:hover, #work3:hover, #work4:hover, #work5:hover, #work6:hover{
+          background-color: rgba(0, 0, 0, 0.5);
+        }   
+       .pictures div::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.6); /* black transparent */
+    opacity: 0;
+    transition: opacity 0.3s ease;
+       }
+.pictures div:hover::after {
+    opacity: 1;
+}
+        #main{
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            margin: 50px 0;
+            width: 90%;
+            margin: auto;
+            background-color: black;
+            margin-top: 20px;
+            margin-bottom: 20px;
+        }
+        #main img{
+            width: 40%;
+            height: 400px;
+        }
+        #mainbox{
+            color: white;
+            width: 50%;
+            display: flex;
+            flex-wrap: nowrap;
+            flex-direction: column;
+            justify-content: space-around;
+            align-items: center;
+        }
+        #mainbox div{
+            width: 50%;
+        }
+        #mainbox h2{
+            font-size: 20px;
+            font-weight: 900;
+            margin-bottom: 10px;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            text-transform: capitalize;
+            text-decoration: underline;
+        }
+        #mainbox h2::selection{
+            background-color: black;
+        }
+        #mainbox p{
+            font-size: 14px;
+            margin-bottom: 10px;
+            color: gray;
+        }
+        #mainbox p::selection{
+            background-color: black;
+        }
+        #mainbox a{
+            text-decoration: underline;
+            color:  white;
+            font-weight: 900;
+            font-size: 14px;
+            cursor: pointer;
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+        #mainbox a:hover{
+            text-decoration: none ;
+        }
+        #testimonials{
+            text-align: center;
+            margin: 50px 0;
+        }
+        #testimonials h2{
+            font-size: 30px;
+            font-weight: 900;
+           color: black;
+            margin-bottom: 20px;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+        #testimonials p{
+            font-size: 20px;
+            color: black;
+            margin-bottom: 10px;
+        }
+        #testimonials h3{
+            display: inline;
+
+        }
+        #testimonials img{
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            border: 2px solid black;
+        }
+    </style>
+</head>
+<body>
+   <div id="top">
+    <p id="p1">phone: <a href="03102365571">03102365571</a></p>
+    <p id="p2">Email: <a href="ahmed.kashif62005@gmail.com">ahmed.kashif62005@gmail.com</a></p>
+    <div id="icons">
+        <i class="fa-brands fa-facebook" style="color:  #1DA493 ;"></i>
+        <i class="fa-brands fa-instagram" style="color: #1DA493 ;"></i>
+        <i class="fa-brands fa-linkedin" style="color: #1DA493 ;"></i>
+        <i class="fa-brands fa-twitter" style="color: #1DA493 ;"></i>
+        <i class="fa-brands fa-tick mark" style="color: #1DA493 ;"></i>
+       
+    </div>
+   </div> 
+   <header>
+    <h1>Create <p>.</p></h1>
+    <div id="links">
+        <a href="#" id="home">Home</a>
+        <a href="#">work</a>
+        <a href="#">services</a>
+        <a href="#">About</a>
+        <a href="#">blog</a>
+        <a href="#">contact</a>
+    </div>
+   </header>
+   <div id="body">
+    <img src="images/kevin-mueller-bTfySKA_WrI-unsplash.jpg" alt="pic">
+    <div id="content">
+        <h2>we love to build web apps</h2>
+        <p>Free web tempalte by colorlib</p>
+        <button>Watch video</button>
+    </div>
+   </div>
+   <div class="heading">
+    <div id="heading1">
+        <h2>Innovate</h2>
+        <ul>
+            <li>Lorem ipsum dolor sit amet consectetur adipisicing elit.</li>
+            <li>Ad nisi sit quia, quaerat recusandae vitae expedita rerum.</li>
+            <li>Lorem ipsum dolor sit amet consectetur adipisicing elit.</li>
+            <li>Ad nisi sit quia, quaerat recusandae vitae expedita rerum.</li>
+        </ul>
+        <ul class="list">
+            <li>Customer Experience</li>
+            <li>Product Management</li>
+            <li>Proof of Concept</li>
+        </ul>
+    </div>
+    <div id="heading2">
+        <h2>Create</h2>
+       <ul>
+            <li>Lorem ipsum dolor sit amet consectetur adipisicing elit.</li>
+            <li>Ad nisi sit quia, quaerat recusandae vitae expedita rerum.</li>
+            <li>Lorem ipsum dolor sit amet consectetur adipisicing elit.</li>
+            <li>Ad nisi sit quia, quaerat recusandae vitae expedita rerum.</li>
+        </ul>
+        <ul     class="list">
+            <li>Web Design</li>
+            <li>Branding</li>
+            <li>Web & App Development</li>
+        </ul>
+    </div>
+    <div id="heading3">
+        <h2>Scale</h2>
+       <ul>
+            <li>Lorem ipsum dolor sit amet consectetur adipisicing elit.</li>
+            <li>Ad nisi sit quia, quaerat recusandae vitae expedita rerum.</li>
+            <li>Lorem ipsum dolor sit amet consectetur adipisicing elit.</li>
+            <li>Ad nisi sit quia, quaerat recusandae vitae expedita rerum.</li>
+        </ul>
+        <ul   class="list">
+            <li>Social Media</li>
+            <li>Paid Campaigns</li>
+            <li>Marketing & SEO</li>
+        </ul>
+    </div>
+   </div>
+   <h2>Our works</h2>
+
+   <div class="pictures">
+    
+    <div id="box1">
+        <img src="images/k-k-Y0DTcx1pGpc-unsplash.jpg" alt="pic">
+        <div id="work1">
+             <h2>Bonzai Tree</h2>
+        <p>Web Application</p>
+        </div>
+       
+    </div>
+    <div id="box2">
+        <img src="images/k-k-Y0DTcx1pGpc-unsplash.jpg" alt="pic">
+        <div id="work2">
+        <h2>Simple Woman</h2>
+        <p>Branding</p>
+        </div>
+    </div>
+    <div id="box3">
+        <img src="images/k-k-Y0DTcx1pGpc-unsplash.jpg" alt="pic">
+        <div id="work3">
+        <h2>Fruits</h2>
+        <p>Website</p>
+        </div>
+   </div>
+   <div id="box4">
+        <img src="images/k-k-Y0DTcx1pGpc-unsplash.jpg" alt="pic">
+        <div id="work4">
+        <h2>Design Material</h2>
+        <p>Web Application</p>
+        </div>
+    </div>
+     <div id="box5">
+        <img src="images/k-k-Y0DTcx1pGpc-unsplash.jpg" alt="pic">
+        <div id="work5">
+        <h2>Handy Food</h2>
+        <p>Branding</p>
+        </div>
+    </div>
+        <div id="box6">
+            <img src="images/k-k-Y0DTcx1pGpc-unsplash.jpg" alt="pic">
+          <div id="work6">
+            <h2>Cat With Cup</h2>
+            <p>Website</p>
+            </div>
+   </div>
+   </div>
+   <div id="main">
+    <img src="images/alex-knight-j4uuKnN43_M-unsplash.jpg" alt="pic">
+    <div id="mainbox">
+        <div id="mainbox1">
+            <h2>Staregy</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque ab nihil quam nesciunt.</p>
+            <a href="#">Read More</a>
+        </div>
+        <div id="mainbox2">
+            <h2>Art Decision</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque ab nihil quam nesciunt.</p>
+            <a href="#">Read More</a>
+        </div>
+                <div id="mainbox3">
+            <h2>Web Devolopment</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque ab nihil quam nesciunt.</p>
+            <a href="#">Read More</a>
+        </div>
+        <div id="mainbox4">
+            <h2>CopyWriting</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque ab nihil quam nesciunt.</p>
+            <a href="#">Read More</a>
+        </div>
+
+    </div>
+   </div>
+   <div id="testimonials">
+    <h2>Testimonials</h2>
+    <p>"Lorem ipsum dolor sit amet, consectetur.</p>
+    <p>adipisicing elit. Dolores, itaque neque,</p>
+    <p>adipisicing elit. Dolores, itaque neque</p>
+    <p>delectus odio iure explicabo."</p>
+    <img src="images/ahmed.jpg" alt=""ahmed>
+    <h3>- John Doe, Company</h3>
+</div>
+   </body>
+</html>
